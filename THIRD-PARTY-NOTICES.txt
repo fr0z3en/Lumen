@@ -1,0 +1,78 @@
+Lumen bundles and builds on the following third-party components.
+Lumen itself is proprietary freeware (see LICENSE.txt). The components below keep their own licenses.
+
+1. zapret / winws2 (packet engine), Lua scripts and fake-packet blobs
+   Copyright (c) bol-van. MIT-style license. https://github.com/bol-van/zapret2
+   The files engine\bin\winws2.exe, engine\lua\*, engine\bin\*.bin are unmodified copies from the
+   zapret-discord-youtube 2.0.0 release.
+
+2. zapret-discord-youtube (strategy set, domain lists, test targets)
+   https://github.com/Flowseal/zapret-discord-youtube
+   Strategies in strategies.json were generated from its general*.bat files; engine\lists and
+   engine\targets.txt are copies. License text of that project:
+
+----------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2016-2026 bol-van
+Copyright (c) 2024-2026 Flowseal
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+This repository contains binary files originating from the project by bol-van,  
+available at: https://github.com/bol-van/zapret/ (licensed under the MIT License).
+
+This repository also includes and depends on WinDivert  
+(https://github.com/basil00/WinDivert), which is licensed under your choice of:
+
+1. The GNU Lesser General Public License (LGPL) Version 3, or  
+2. The GNU General Public License (GPL) Version 2.
+
+Binary distributions of WinDivert are included in this project as-is, without modification.  
+The corresponding source code and license terms for WinDivert are available at  
+https://github.com/basil00/WinDivert.
+
+---
+
+To comply with the licenses of these projects:
+
+1. The original copyright notices and licenses (above) are retained.  
+2. The use of WinDivert in this project is governed by its licensing terms (LGPLv3/GPLv2).  
+3. This repository provides only binary files and does not include the source code of  
+   the project by bol-van or modifications to WinDivert.
+----------------------------------------------------------------------
+
+3. WinDivert (packet capture driver): WinDivert.dll and WinDivert64.sys
+   Copyright (c) basil00. Dual license LGPL v3 / GPL v2. Unmodified binaries.
+   Source and license: https://github.com/basil00/WinDivert
+   You can replace both files with your own build of WinDivert 2.x.
+
+4. Cygwin runtime: cygwin1.dll
+   LGPL v3 with linking exception. Unmodified. https://www.cygwin.com/ (source: https://cygwin.com/git/)
+
+5. Microsoft Edge WebView2 (the window of the program): Microsoft.Web.WebView2.*.dll, WebView2Loader.dll
+   See WebView2-LICENSE.txt. The WebView2 Runtime itself is installed from Microsoft's own installer.
+
+6. Node.js (runs the local server of the program): node\node.exe (Windows), node/bin/node (Linux)
+   MIT license, https://github.com/nodejs/node/blob/main/LICENSE
+
+7. bytenode (reads the compiled program code): app\node_modules\bytenode
+   MIT license, https://github.com/bytenode/bytenode

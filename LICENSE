@@ -1,0 +1,41 @@
+ЛИЦЕНЗИОННОЕ СОГЛАШЕНИЕ / END USER LICENSE AGREEMENT — Lumen 1.0.0
+
+© 2026 Lumen. Все права защищены. / All rights reserved.
+
+1. Права. Программа Lumen (далее «Программа») принадлежит правообладателю. Вам предоставляется
+   бесплатное, неисключительное, непередаваемое право устанавливать и использовать Программу
+   в личных и коммерческих целях на своих компьютерах.
+
+2. Запрещено без письменного разрешения правообладателя:
+   а) копировать, продавать, сдавать в аренду и распространять Программу или её части, кроме
+      распространения неизменённого установщика или архива, полученных от правообладателя;
+   б) декомпилировать, дизассемблировать, извлекать исходный код или байт-код, восстанавливать
+      алгоритмы Программы, изменять её файлы и создавать производные работы, за исключением случаев,
+      когда закон прямо запрещает такое ограничение;
+   в) удалять или изменять уведомления об авторских правах;
+   г) использовать Программу для нарушения прав третьих лиц.
+
+3. Использование. Программа меняет только сетевой трафик вашего компьютера. Законы о доступе к
+   информации в разных странах различаются, вы отвечаете за то, чтобы пользоваться Программой в
+   соответствии с правилами, которые действуют для вас.
+
+4. Отказ от гарантий. Программа предоставляется «как есть», без гарантий. Правообладатель не
+   отвечает за убытки, потерю данных, сбои сети или других программ, возникшие при использовании
+   Программы.
+
+5. Сторонние компоненты сохраняют свои лицензии, которые действуют для этих компонентов и не
+   ограничиваются пунктом 2: zapret (bol-van) и zapret-discord-youtube (Flowseal) — MIT, WinDivert —
+   LGPL v3 / GPL v2, Cygwin runtime — LGPL v3, Node.js — MIT, bytenode — MIT, Microsoft Edge WebView2
+   (лицензия Microsoft в файле WebView2-LICENSE.txt). Подробности: THIRD-PARTY-NOTICES.txt.
+   Файлы WinDivert.dll и WinDivert64.sys можно заменить собственной сборкой WinDivert 2.x.
+
+6. Нарушение условий прекращает действие лицензии. Установка или использование Программы
+   означает согласие с этими условиями.
+
+---
+Lumen is free to install and use, personally and commercially. The software is provided "as is",
+without warranty of any kind. You may not copy, resell, decompile, reverse engineer, modify or
+redistribute the software, except the unmodified installer or archive obtained from the copyright
+holder. Third-party components keep their own licenses (see THIRD-PARTY-NOTICES.txt); those
+licenses apply to those components, and the WinDivert files may be replaced by your own build of
+WinDivert 2.x. You are responsible for using the software in accordance with the rules that apply to you.
